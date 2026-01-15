@@ -1,1 +1,1 @@
-# Shark-Attack-Excel
+Imported the dataset using the data import tool, removed duplicate records, and combined the date and year columns to create a full date field. Cleaned the dataset by removing irrelevant rows and dropping two unnecessary columns. Standardized text values by replacing abbreviated words with full terms and corrected time formatting using Find and Replace. Finally, applied Text to Columns to remove unnecessary extra text and ensure consistent, structured data.
